@@ -1,0 +1,78 @@
+.resume-paper {
+  --paper-background: #ffffff;
+  --text-primary: #171717;
+  --text-secondary: #525252;
+  --accent-color: #2563eb;
+  --border-color: #d4d4d4;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-heading: "Georgia", serif;
+
+  background-color: var(--paper-background);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  padding: 2.5rem;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.resume-header {
+  text-align: center;
+  border-bottom: 2px solid var(--text-primary);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.resume-header h1 {
+  font-family: var(--font-heading);
+  font-size: 2.75rem;
+  margin: 0;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.resume-header p {
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.resume-section {
+  margin-bottom: 2rem;
+}
+
+.resume-section h2 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent-color);
+}
+
+.resume-item {
+  margin-bottom: 1.25rem;
+}
+
+.resume-item h3 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.resume-item h4 {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 400;
+  margin: 0.1rem 0 0.4rem;
+  color: var(--text-secondary);
+}
+
+.resume-item p {
+  margin: 0;
+  font-size: 0.95rem;
+}

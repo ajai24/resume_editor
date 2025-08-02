@@ -1,0 +1,17 @@
+.editor-header {
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.editor-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #111827;
+}
+
+.editor-main {
+  padding: 1.5rem 2rem;
+  background-color: #f9fafb;
+}
